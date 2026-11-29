@@ -22,8 +22,8 @@
     "flow_state": "FLOW_UNAVAILABLE"
   },
   "price_trend": {
-    "latest_close": 5320.0,
-    "latest_close_as_of": "2026-11-20",
+    "latest_close": 5340.0,
+    "latest_close_as_of": "2026-11-27",
     "price_status": "AVAILABLE",
     "price_source": "data/market/adjusted/stocks/117700.parquet",
     "score_trend": {
@@ -38,12 +38,12 @@
       "change_12m": -71.81
     },
     "trading_value_state": "TRADING_VALUE_WEAKENING",
-    "trading_value_explanation": "최근 거래대금이 지속 감소(둔화)하는 흐름입니다. 5일 평균 거래대금(61.26억원)이 20일 평균(89.59억원) 및 60일 평균(150.40억원)을 밑돌고 있습니다.",
-    "avg_trading_value_1d_eok": 65.1,
-    "avg_trading_value_5d_eok": 61.26,
-    "avg_trading_value_10d_eok": 84.89,
-    "avg_trading_value_20d_eok": 89.59,
-    "avg_trading_value_60d_eok": 150.4
+    "trading_value_explanation": "최근 거래대금이 지속 감소(둔화)하는 흐름입니다. 5일 평균 거래대금(54.20억원)이 20일 평균(82.29억원) 및 60일 평균(136.81억원)을 밑돌고 있습니다.",
+    "avg_trading_value_1d_eok": 31.78,
+    "avg_trading_value_5d_eok": 54.2,
+    "avg_trading_value_10d_eok": 57.73,
+    "avg_trading_value_20d_eok": 82.29,
+    "avg_trading_value_60d_eok": 136.81
   },
   "pattern": {
     "official_stage": "PROGRESSED",
@@ -405,7 +405,7 @@
     "status": "NOT_APPLICABLE",
     "applicability": "NOT_APPLICABLE",
     "reason": "ASSET_TYPE_NOT_APPLICABLE",
-    "requested_as_of": "2026-11-22",
+    "requested_as_of": "2026-11-29",
     "company_family": null,
     "currency": "KRW",
     "filter_status": "NOT_APPLICABLE",
@@ -476,17 +476,17 @@
       }
     ],
     "eligibility": {
-      "as_of": "2026-11-20",
+      "as_of": "2026-11-27",
       "official_etf36_membership": true,
       "listing_date": "2009-10-30",
       "listing_age_pass": true,
-      "raw_close_krw": 5320.0,
+      "raw_close_krw": 5340.0,
       "minimum_raw_close_krw": 1000,
       "raw_close_pass": true,
-      "avg_volume_20d_shares": 1529068.0,
+      "avg_volume_20d_shares": 1451130.05,
       "volume_window_sessions": 20,
-      "volume_window_start": "2026-10-26",
-      "volume_window_end": "2026-11-20",
+      "volume_window_start": "2026-11-02",
+      "volume_window_end": "2026-11-27",
       "volume_window_includes_signal_date": true,
       "minimum_avg_volume_20d_shares": 10000,
       "volume_pass": true,
@@ -500,8 +500,8 @@
     }
   },
   "technical_details": {
-    "requested_as_of": "2026-11-22",
-    "reference_market_date": "2026-11-20",
+    "requested_as_of": "2026-11-29",
+    "reference_market_date": "2026-11-27",
     "report_version": "0.6",
     "report_status": "PARTIAL",
     "asset_type": "ETF",
@@ -515,20 +515,20 @@
     "market_strength_status": "NOT_EVALUATED",
     "relative_strength_status": "NOT_EVALUATED",
     "trading_value_state": "TRADING_VALUE_WEAKENING",
-    "price_as_of": "2026-11-20",
+    "price_as_of": "2026-11-27",
     "price_status": "AVAILABLE",
     "price_source": "data/market/adjusted/stocks/117700.parquet",
     "sector_name": null,
     "data_quality": {
       "cache_present": true,
       "cache_first_date": "2014-01-02",
-      "cache_last_date": "2026-11-20",
-      "daily_rows_count": 3162,
+      "cache_last_date": "2026-11-27",
+      "daily_rows_count": 3167,
       "completed_month_count": 154,
       "quality_status": "OK",
       "quality_flags": []
     },
-    "source_report": "artifacts/reporting/etf_stock_reports/20261122/json/117700_KODEX 건설.json"
+    "source_report": "artifacts/reporting/etf_stock_reports/20261129/json/117700_KODEX 건설.json"
   },
   "external_links": {
     "naver_finance": "https://finance.naver.com/item/main.naver?code=117700",

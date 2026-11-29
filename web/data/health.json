@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T01:47:17.723880Z",
-  "requested_as_of": "2026-11-22",
-  "reference_market_date": "2026-11-20",
+  "generated_at": "2026-11-29T04:01:30.911100Z",
+  "requested_as_of": "2026-11-29",
+  "reference_market_date": "2026-11-27",
   "overall_status": "NORMAL",
   "market_data": {
     "status": "NORMAL",
-    "latest_trading_date": "2026-11-20",
-    "certified_through": "2026-11-22",
+    "latest_trading_date": "2026-11-27",
+    "certified_through": "2026-11-29",
     "authority_version": "ROLLING_MARKET_DATA_V01",
     "source": {
       "path": "data/market/rolling_authority/manifest.json",
-      "as_of": "2026-11-20",
+      "as_of": "2026-11-27",
       "generated_at": "2026-09-14T01:20:32.586563+00:00"
     }
   },
   "universe": {
     "status": "NORMAL",
     "count": 4313,
-    "snapshot_date": "2026-11-20",
+    "snapshot_date": "2026-11-27",
     "asset_type_counts": {
-      "COMMON": 2557,
+      "COMMON": 2558,
       "ETF": 1167,
       "ETN": 375,
       "PREFERRED": 96,
       "REIT": 22,
-      "SPAC": 65,
+      "SPAC": 64,
       "UNKNOWN": 31
     },
     "source": {
       "path": "data/reference/krx_instrument_metadata.parquet",
-      "as_of": "2026-11-20"
+      "as_of": "2026-11-27"
     }
   },
   "fundamentals": {
     "status": "NORMAL",
     "run_status": "COMPLETE",
-    "requested_as_of": "2026-11-22",
+    "requested_as_of": "2026-11-29",
     "completed": 4313,
     "total": 4313,
     "remaining": 0,
@@ -45,15 +45,15 @@
       "DATA_UNAVAILABLE": 273,
       "FILTERED_ANNUAL_REVENUE": 578,
       "FILTERED_NET_LOSS": 199,
-      "FILTERED_OPERATING_LOSS": 357,
-      "FILTERED_QUARTERLY_REVENUE": 9,
-      "NOT_APPLICABLE": 1823,
-      "PASS": 1074
+      "FILTERED_OPERATING_LOSS": 356,
+      "FILTERED_QUARTERLY_REVENUE": 10,
+      "NOT_APPLICABLE": 1822,
+      "PASS": 1075
     },
     "data_status_counts": {
       "DATA_UNAVAILABLE": 273,
-      "NOT_APPLICABLE": 1823,
-      "PARTIAL": 2217
+      "NOT_APPLICABLE": 1822,
+      "PARTIAL": 2218
     },
     "output_integrity": {
       "valid_output_count": 4313,
@@ -62,14 +62,14 @@
       "duplicate_payload_count": 0
     },
     "source": {
-      "production_directory": "artifacts/fundamentals/production/20261122",
+      "production_directory": "artifacts/fundamentals/production/20261129",
       "manifest": {
-        "path": "artifacts/fundamentals/production/20261122/manifest.json",
-        "as_of": "2026-11-22"
+        "path": "artifacts/fundamentals/production/20261129/manifest.json",
+        "as_of": "2026-11-29"
       },
       "outputs": {
-        "path": "artifacts/fundamentals/production/20261122/tickers",
-        "as_of": "2026-11-22"
+        "path": "artifacts/fundamentals/production/20261129/tickers",
+        "as_of": "2026-11-29"
       }
     }
   },
@@ -77,24 +77,24 @@
     "status": "NORMAL",
     "reason": "Stock Report v0.7 and Web Fundamentals artifacts are complete.",
     "source": {
-      "path": "artifacts/fundamentals/production/20261122/manifest.json",
-      "as_of": "2026-11-22"
+      "path": "artifacts/fundamentals/production/20261129/manifest.json",
+      "as_of": "2026-11-29"
     },
-    "existing_artifact_count": 1248,
+    "existing_artifact_count": 1250,
     "artifact_source": {
-      "path": "artifacts/reporting/stock_reports/20261122",
-      "as_of": "2026-11-22"
+      "path": "artifacts/reporting/stock_reports/20261129",
+      "as_of": "2026-11-29"
     },
     "report_version": "0.7",
     "ready": true,
-    "source_json_count": 1248,
-    "source_markdown_count": 1248,
+    "source_json_count": 1250,
+    "source_markdown_count": 1250,
     "v05_count": 0,
-    "v07_count": 1248,
+    "v07_count": 1250,
     "schema_errors": 0,
-    "fundamentals_integrated_count": 1248,
-    "web_compact_count": 1248,
-    "web_fundamentals_integrated_count": 1248,
-    "web_index_available_report_count": 1248
+    "fundamentals_integrated_count": 1250,
+    "web_compact_count": 1250,
+    "web_fundamentals_integrated_count": 1250,
+    "web_index_available_report_count": 1250
   }
 }

@@ -23,8 +23,8 @@
     "flow_state": "FLOW_DISTRIBUTION"
   },
   "price_trend": {
-    "latest_close": 105900.0,
-    "latest_close_as_of": "2026-11-20",
+    "latest_close": 101900.0,
+    "latest_close_as_of": "2026-11-27",
     "price_status": "AVAILABLE",
     "price_source": "data/market/adjusted/stocks/012750.parquet",
     "score_trend": {
@@ -39,12 +39,12 @@
       "change_12m": 0.0
     },
     "trading_value_state": "TRADING_VALUE_STABLE",
-    "trading_value_explanation": "최근 거래대금이 급격한 변동 없이 일정 범위(90.13억원 수준)를 안정적으로 유지하고 있습니다.",
-    "avg_trading_value_1d_eok": 79.28,
-    "avg_trading_value_5d_eok": 84.14,
-    "avg_trading_value_10d_eok": 80.12,
-    "avg_trading_value_20d_eok": 90.13,
-    "avg_trading_value_60d_eok": 83.4
+    "trading_value_explanation": "최근 거래대금이 급격한 변동 없이 일정 범위(90.02억원 수준)를 안정적으로 유지하고 있습니다.",
+    "avg_trading_value_1d_eok": 58.04,
+    "avg_trading_value_5d_eok": 83.71,
+    "avg_trading_value_10d_eok": 83.92,
+    "avg_trading_value_20d_eok": 90.02,
+    "avg_trading_value_60d_eok": 85.64
   },
   "pattern": {
     "official_stage": "EARLY_TREND",
@@ -363,14 +363,14 @@
     "applicability": "APPLICABLE",
     "evaluation_status": "READY",
     "pattern_b_state": "OVERHEATED",
-    "as_of": "2026-11-20",
+    "as_of": "2026-11-27",
     "freshness_status": "CURRENT",
-    "expected_weekly_bar": "2026-11-20",
+    "expected_weekly_bar": "2026-11-27",
     "range_36m": 0.8355140186915888,
     "monthly_ma24_distance": 0.3191561181434599,
-    "range_52w": 0.9583333333333334,
+    "range_52w": 0.8602941176470589,
     "monthly_last_bar": "2026-10-31",
-    "weekly_last_bar": "2026-11-20",
+    "weekly_last_bar": "2026-11-27",
     "reason_codes": [],
     "reason_details": [],
     "monthly_history": [
@@ -485,14 +485,14 @@
         "weekly_last_bar": "2026-10-30"
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-27",
         "evaluation_status": "READY",
         "pattern_b_state": "OVERHEATED",
         "range_36m": 0.8355140186915888,
         "monthly_ma24_distance": 0.3191561181434599,
-        "range_52w": 0.9583333333333334,
+        "range_52w": 0.8602941176470589,
         "monthly_last_bar": "2026-10-31",
-        "weekly_last_bar": "2026-11-20"
+        "weekly_last_bar": "2026-11-27"
       }
     ],
     "monthly_history_24m": [
@@ -737,14 +737,14 @@
         "weekly_last_bar": "2026-10-30"
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-27",
         "evaluation_status": "READY",
         "pattern_b_state": "OVERHEATED",
         "range_36m": 0.8355140186915888,
         "monthly_ma24_distance": 0.3191561181434599,
-        "range_52w": 0.9583333333333334,
+        "range_52w": 0.8602941176470589,
         "monthly_last_bar": "2026-10-31",
-        "weekly_last_bar": "2026-11-20"
+        "weekly_last_bar": "2026-11-27"
       }
     ],
     "provenance": {
@@ -764,49 +764,49 @@
     "applicability": "APPLICABLE",
     "data_status": "READY",
     "benchmark_name": "코스피",
-    "benchmark_last_observation_date": "2026-11-20",
-    "stock_return_2w": 0.07841140529531576,
-    "stock_return_1m": 0.09627329192546585,
-    "stock_return_3m": 0.3753246753246753,
-    "stock_return_6m": 0.5021276595744681,
-    "stock_return_12m": 0.40264900662251657,
-    "market_rs_2w": 0.1204255072441367,
-    "market_rs_1m": 0.24570309708054805,
-    "market_rs_3m": 0.8275221519726608,
-    "market_rs_6m": 1.3183047857617076,
-    "market_rs_12m": 0.17317720057969654,
-    "percentile_2w": 92.43594957299716,
-    "percentile_1m": 91.30434782608695,
-    "percentile_3m": 98.12578092461474,
-    "percentile_6m": 98.29931972789116,
-    "percentile_12m": 78.50506756756756,
+    "benchmark_last_observation_date": "2026-11-27",
+    "stock_return_2w": 0.009910802775024763,
+    "stock_return_1m": 0.05377456049638063,
+    "stock_return_3m": 0.2753441802252816,
+    "stock_return_6m": 0.47681159420289854,
+    "stock_return_12m": 0.35505319148936176,
+    "market_rs_2w": 0.08692254162300062,
+    "market_rs_1m": 0.27285646276343023,
+    "market_rs_3m": 0.7663499253921255,
+    "market_rs_6m": 1.4177033640236485,
+    "market_rs_12m": 0.127240028500202,
+    "percentile_2w": 84.0520748576078,
+    "percentile_1m": 90.6929069290693,
+    "percentile_3m": 97.45089845382365,
+    "percentile_6m": 98.44863731656184,
+    "percentile_12m": 78.46283783783784,
     "explanation": "기간별 시장 상대강도가 엇갈리는 혼조 흐름입니다."
   },
   "flow": {
     "data_status": "READY",
     "state": "FLOW_DISTRIBUTION",
-    "net_buy_value_1d_krw": -1528227500.0,
-    "net_buy_value_5d_krw": -3386962500.0,
-    "net_buy_value_10d_krw": -9374231350.0,
-    "net_buy_value_20d_krw": -39741868400.0,
-    "net_buy_value_60d_krw": -70614348700.0,
-    "intensity_1d": -0.1928,
-    "intensity_5d": -0.0805,
-    "intensity_10d": -0.117,
-    "intensity_20d": -0.2205,
-    "intensity_60d": -0.1411,
+    "net_buy_value_1d_krw": -408966850.0,
+    "net_buy_value_5d_krw": -4440428600.0,
+    "net_buy_value_10d_krw": -7827391100.0,
+    "net_buy_value_20d_krw": -34408061600.0,
+    "net_buy_value_60d_krw": -73683707850.0,
+    "intensity_1d": -0.0705,
+    "intensity_5d": -0.1061,
+    "intensity_10d": -0.0933,
+    "intensity_20d": -0.1911,
+    "intensity_60d": -0.1434,
     "positive_days_1d": 0,
-    "positive_days_5d": 2,
-    "positive_days_10d": 3,
+    "positive_days_5d": 0,
+    "positive_days_10d": 2,
     "positive_days_20d": 3,
     "positive_days_60d": 15,
-    "explanation": "5일, 20일, 60일 모두 외국인 누적 순매도 상태로, 중단기 외국인 수급은 전반적인 매도 우위(이탈) 흐름입니다 (5일 순매수 강도: -8.05%)."
+    "explanation": "5일, 20일, 60일 모두 외국인 누적 순매도 상태로, 중단기 외국인 수급은 전반적인 매도 우위(이탈) 흐름입니다 (5일 순매수 강도: -10.61%)."
   },
   "fundamentals": {
     "status": "PARTIAL",
     "applicability": "APPLICABLE",
     "reason": "DISPLAY_WINDOW_PARTIAL",
-    "requested_as_of": "2026-11-22",
+    "requested_as_of": "2026-11-29",
     "company_family": "NON_FINANCIAL",
     "currency": "KRW",
     "filter_status": "PASS",
@@ -1136,7 +1136,7 @@
         "exit_execution_date": null,
         "exit_price": null,
         "trade_status": "OPEN_AT_CUTOFF",
-        "return_pct": 9.18,
+        "return_pct": 5.05,
         "lifecycle_class": "NEVER_PROGRESSED"
       }
     ],
@@ -1146,40 +1146,35 @@
     "strategy_replay_mode": "CANONICAL_LEDGER_INCREMENTAL_V01",
     "strategy_replay_scope": {
       "type": "PUBLISHED_COMMON_REPORTS",
-      "report_count": 1248,
-      "requested_as_of": "2026-11-22",
-      "reference_market_date": "2026-11-20",
+      "report_count": 1250,
+      "requested_as_of": "2026-11-29",
+      "reference_market_date": "2026-11-27",
       "output_strategy_id": "PATTERN_A_FAST_FINAL_STRATEGY_V02_ALIGNMENT_MCAP_500B",
       "prior_canonical": {
-        "requested_as_of": "2026-11-08",
-        "reference_market_date": "2026-11-06",
-        "strategy_replay_mode": "FULL_HISTORY_ALIGNMENT_WEB",
-        "strategy_replay_digest": "47b51ac1778327c9658efe769b49ff117b706ba9a82da2533c97b503de739d7c",
-        "report_files_sha256": "19af234c939d6f74d9f8aad71836d4fb0da66b4cac65b1db56786f9243ce139f",
-        "report_count": 1432
+        "requested_as_of": "2026-11-22",
+        "reference_market_date": "2026-11-20",
+        "strategy_replay_mode": "CANONICAL_LEDGER_INCREMENTAL_V01",
+        "strategy_replay_digest": "57682d5489569063286b2ba705da2a8823dcda092eb5b29a9fd43d01e98d0af5",
+        "report_files_sha256": "9ec87556950d653a253f80b30ed7bef356584e998e19542f245c3c322e6dd1d1",
+        "report_count": 1248
       },
       "new_sessions": [
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20"
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
       ],
-      "event_count": 4,
-      "events_sha256": "ef924831e81191a8be8d6410f4ed7aa3cc8d31d093d46e445cd83a06e38b2e5b"
+      "event_count": 2,
+      "events_sha256": "506ee10ad90bf2f26edf72eae7542ab84005f27fd93167e4f5228d4b84954a0b"
     },
-    "strategy_replay_digest": "57682d5489569063286b2ba705da2a8823dcda092eb5b29a9fd43d01e98d0af5",
+    "strategy_replay_digest": "2ca09600be21cf39eedfdc64f4b496b111ea23d630ef98257ad7988f95dd521d",
     "research_group_id": "ALIGNMENT_MCAP_500B",
     "promotion_gate_audit": []
   },
   "technical_details": {
-    "requested_as_of": "2026-11-22",
-    "reference_market_date": "2026-11-20",
+    "requested_as_of": "2026-11-29",
+    "reference_market_date": "2026-11-27",
     "report_version": "0.7",
     "report_status": "READY",
     "asset_type": "COMMON",
@@ -1193,20 +1188,20 @@
     "market_strength_status": "READY",
     "relative_strength_status": "READY",
     "trading_value_state": "TRADING_VALUE_STABLE",
-    "price_as_of": "2026-11-20",
+    "price_as_of": "2026-11-27",
     "price_status": "AVAILABLE",
     "price_source": "data/market/adjusted/stocks/012750.parquet",
     "sector_name": null,
     "data_quality": {
       "cache_present": true,
       "cache_first_date": "2010-01-04",
-      "cache_last_date": "2026-11-20",
-      "daily_rows_count": 4156,
+      "cache_last_date": "2026-11-27",
+      "daily_rows_count": 4161,
       "completed_month_count": 202,
       "quality_status": "OK",
       "quality_flags": []
     },
-    "source_report": "artifacts/reporting/stock_reports/20261122/json/012750_에스원.json"
+    "source_report": "artifacts/reporting/stock_reports/20261129/json/012750_에스원.json"
   },
   "external_links": {
     "naver_finance": "https://finance.naver.com/item/main.naver?code=012750",

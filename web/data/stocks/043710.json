@@ -1,0 +1,1163 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "ticker": "043710",
+    "name": "코스리거글로벌",
+    "market": "KOSDAQ",
+    "asset_type": "COMMON",
+    "isu_cd": "KR7043710003"
+  },
+  "availability": {
+    "report_available": true,
+    "report_status": "READY"
+  },
+  "decision": {
+    "action": "WAIT",
+    "strategy_state": "WAIT",
+    "canonical_position": "FLAT",
+    "action_reason": "ENTRY_CONDITIONS_NOT_MET",
+    "is_investable": false
+  },
+  "summary": {
+    "trend_stage": "TRANSITION",
+    "flow_state": "FLOW_RECENT_RECOVERY"
+  },
+  "price_trend": {
+    "latest_close": 4790.0,
+    "latest_close_as_of": "2026-11-27",
+    "price_status": "AVAILABLE",
+    "price_source": "data/market/adjusted/stocks/043710.parquet",
+    "score_trend": {
+      "current_score": 51.58,
+      "score_1m_ago": 55.75,
+      "score_3m_ago": 69.93,
+      "score_6m_ago": null,
+      "score_12m_ago": 71.92,
+      "change_1m": -4.17,
+      "change_3m": -18.35,
+      "change_6m": null,
+      "change_12m": -20.34
+    },
+    "trading_value_state": "TRADING_VALUE_EXPANDING",
+    "trading_value_explanation": "최근 거래대금이 지속 확대되는 흐름입니다. 5일 평균 거래대금(4.98억원)은 20일 평균의 약 3.43배이며 60일 평균(0.66억원)을 상회하고 있습니다.",
+    "avg_trading_value_1d_eok": 2.12,
+    "avg_trading_value_5d_eok": 4.98,
+    "avg_trading_value_10d_eok": 2.64,
+    "avg_trading_value_20d_eok": 1.45,
+    "avg_trading_value_60d_eok": 0.66
+  },
+  "pattern": {
+    "official_stage": "TRANSITION",
+    "candidate_state": "candidate",
+    "score": 51.58,
+    "history_12m": [
+      {
+        "as_of": "2025-10-31",
+        "close": 4385.0,
+        "score": 71.92,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-11-28",
+        "close": 4310.0,
+        "score": 57.13,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-12-30",
+        "close": 4075.0,
+        "score": 42.92,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-01-30",
+        "close": 4380.0,
+        "score": 52.7,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-02-27",
+        "close": 4325.0,
+        "score": 53.19,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-03-31",
+        "close": 4145.0,
+        "score": 61.61,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-04-30",
+        "close": null,
+        "score": null,
+        "stage": "UNAVAILABLE",
+        "candidate_state": "insufficient_data",
+        "data_available": false
+      },
+      {
+        "as_of": "2026-05-29",
+        "close": 4260.0,
+        "score": 58.41,
+        "stage": "UNAVAILABLE",
+        "candidate_state": "insufficient_data",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-06-30",
+        "close": 3740.0,
+        "score": 62.35,
+        "stage": "UNAVAILABLE",
+        "candidate_state": "insufficient_data",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-07-31",
+        "close": 3300.0,
+        "score": 69.93,
+        "stage": "UNAVAILABLE",
+        "candidate_state": "insufficient_data",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-08-31",
+        "close": 2980.0,
+        "score": 61.47,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-09-30",
+        "close": 3140.0,
+        "score": 55.75,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-10-30",
+        "close": 2945.0,
+        "score": 51.58,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      }
+    ],
+    "history_24m": [
+      {
+        "as_of": "2024-10-31",
+        "close": 3305.0,
+        "score": 24.84,
+        "stage": "BASE",
+        "candidate_state": "watch",
+        "data_available": true
+      },
+      {
+        "as_of": "2024-11-29",
+        "close": 2840.0,
+        "score": 0.0,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2024-12-30",
+        "close": 2800.0,
+        "score": 0.0,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-01-31",
+        "close": 3060.0,
+        "score": 0.0,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-02-28",
+        "close": 2955.0,
+        "score": 17.04,
+        "stage": "BASE",
+        "candidate_state": "watch",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-03-31",
+        "close": 2770.0,
+        "score": 17.98,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-04-30",
+        "close": 3430.0,
+        "score": 22.64,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-05-30",
+        "close": 3480.0,
+        "score": 26.93,
+        "stage": "TRANSITION",
+        "candidate_state": "candidate",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-06-30",
+        "close": 5760.0,
+        "score": 59.86,
+        "stage": "TRANSITION",
+        "candidate_state": "candidate",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-07-31",
+        "close": 5390.0,
+        "score": 82.12,
+        "stage": "EARLY_TREND",
+        "candidate_state": "candidate",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-08-29",
+        "close": 4890.0,
+        "score": 89.12,
+        "stage": "TRANSITION",
+        "candidate_state": "candidate",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-09-30",
+        "close": 4600.0,
+        "score": 73.05,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-10-31",
+        "close": 4385.0,
+        "score": 71.92,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-11-28",
+        "close": 4310.0,
+        "score": 57.13,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2025-12-30",
+        "close": 4075.0,
+        "score": 42.92,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-01-30",
+        "close": 4380.0,
+        "score": 52.7,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-02-27",
+        "close": 4325.0,
+        "score": 53.19,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-03-31",
+        "close": 4145.0,
+        "score": 61.61,
+        "stage": "PROGRESSED",
+        "candidate_state": "late",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-04-30",
+        "close": null,
+        "score": null,
+        "stage": "UNAVAILABLE",
+        "candidate_state": "insufficient_data",
+        "data_available": false
+      },
+      {
+        "as_of": "2026-05-29",
+        "close": 4260.0,
+        "score": 58.41,
+        "stage": "UNAVAILABLE",
+        "candidate_state": "insufficient_data",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-06-30",
+        "close": 3740.0,
+        "score": 62.35,
+        "stage": "UNAVAILABLE",
+        "candidate_state": "insufficient_data",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-07-31",
+        "close": 3300.0,
+        "score": 69.93,
+        "stage": "UNAVAILABLE",
+        "candidate_state": "insufficient_data",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-08-31",
+        "close": 2980.0,
+        "score": 61.47,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-09-30",
+        "close": 3140.0,
+        "score": 55.75,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      },
+      {
+        "as_of": "2026-10-30",
+        "close": 2945.0,
+        "score": 51.58,
+        "stage": "WEAK",
+        "candidate_state": "blocked",
+        "data_available": true
+      }
+    ]
+  },
+  "pattern_b": {
+    "applicability": "APPLICABLE",
+    "evaluation_status": "READY",
+    "pattern_b_state": "DEPRESSED",
+    "as_of": "2026-11-27",
+    "freshness_status": "CURRENT",
+    "expected_weekly_bar": "2026-11-27",
+    "range_36m": 0.1358288770053476,
+    "monthly_ma24_distance": -0.2357679623722766,
+    "range_52w": 0.8493150684931506,
+    "monthly_last_bar": "2026-10-31",
+    "weekly_last_bar": "2026-11-27",
+    "reason_codes": [],
+    "reason_details": [],
+    "monthly_history": [
+      {
+        "as_of": "2025-12-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.35973597359735976,
+        "monthly_ma24_distance": 0.12614428003915035,
+        "range_52w": 0.34845132743362833,
+        "monthly_last_bar": "2025-12-31",
+        "weekly_last_bar": "2025-12-26"
+      },
+      {
+        "as_of": "2026-01-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.42684268426842686,
+        "monthly_ma24_distance": 0.19774397538882238,
+        "range_52w": 0.42367256637168144,
+        "monthly_last_bar": "2026-01-31",
+        "weekly_last_bar": "2026-01-30"
+      },
+      {
+        "as_of": "2026-02-28",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.41474147414741475,
+        "monthly_ma24_distance": 0.17043468455770427,
+        "range_52w": 0.41150442477876104,
+        "monthly_last_bar": "2026-02-28",
+        "weekly_last_bar": "2026-02-27"
+      },
+      {
+        "as_of": "2026-03-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.37513751375137516,
+        "monthly_ma24_distance": 0.10884467480354454,
+        "range_52w": 0.37831858407079644,
+        "monthly_last_bar": "2026-03-31",
+        "weekly_last_bar": "2026-03-27"
+      },
+      {
+        "as_of": "2026-04-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.45874587458745875,
+        "monthly_ma24_distance": 0.18746924717073976,
+        "range_52w": 0.3431241655540721,
+        "monthly_last_bar": "2026-04-30",
+        "weekly_last_bar": "2026-04-17"
+      },
+      {
+        "as_of": "2026-05-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.4004400440044004,
+        "monthly_ma24_distance": 0.09988704211715338,
+        "range_52w": 0.252400548696845,
+        "monthly_last_bar": "2026-05-31",
+        "weekly_last_bar": "2026-05-29"
+      },
+      {
+        "as_of": "2026-06-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.28602860286028603,
+        "monthly_ma24_distance": -0.03897216274089932,
+        "range_52w": 0.07396870554765292,
+        "monthly_last_bar": "2026-06-30",
+        "weekly_last_bar": "2026-06-26"
+      },
+      {
+        "as_of": "2026-07-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.18921892189218922,
+        "monthly_ma24_distance": -0.15207965312349447,
+        "range_52w": 0.21164772727272727,
+        "monthly_last_bar": "2026-07-31",
+        "weekly_last_bar": "2026-07-31"
+      },
+      {
+        "as_of": "2026-08-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.1188118811881188,
+        "monthly_ma24_distance": -0.23199999999999998,
+        "range_52w": 0.12845528455284552,
+        "monthly_last_bar": "2026-08-31",
+        "weekly_last_bar": "2026-08-28"
+      },
+      {
+        "as_of": "2026-09-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.1641304347826087,
+        "monthly_ma24_distance": -0.18832462706661635,
+        "range_52w": 0.21879815100154082,
+        "monthly_last_bar": "2026-09-30",
+        "weekly_last_bar": "2026-09-25"
+      },
+      {
+        "as_of": "2026-10-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.1358288770053476,
+        "monthly_ma24_distance": -0.2357679623722766,
+        "range_52w": 0.19126506024096385,
+        "monthly_last_bar": "2026-10-31",
+        "weekly_last_bar": "2026-10-30"
+      },
+      {
+        "as_of": "2026-11-27",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.1358288770053476,
+        "monthly_ma24_distance": -0.2357679623722766,
+        "range_52w": 0.8493150684931506,
+        "monthly_last_bar": "2026-10-31",
+        "weekly_last_bar": "2026-11-27"
+      }
+    ],
+    "monthly_history_24m": [
+      {
+        "as_of": "2024-11-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEEP_DEPRESSED",
+        "range_36m": 0.02443857331571995,
+        "monthly_ma24_distance": -0.22116208649945723,
+        "range_52w": 0.11526479750778816,
+        "monthly_last_bar": "2024-11-30",
+        "weekly_last_bar": "2024-11-29"
+      },
+      {
+        "as_of": "2024-12-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEEP_DEPRESSED",
+        "range_36m": 0.046242774566473986,
+        "monthly_ma24_distance": -0.21937619794389263,
+        "range_52w": 0.11263736263736264,
+        "monthly_last_bar": "2024-12-31",
+        "weekly_last_bar": "2024-12-27"
+      },
+      {
+        "as_of": "2025-01-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.07964033397559409,
+        "monthly_ma24_distance": -0.13630483358814527,
+        "range_52w": 0.34065934065934067,
+        "monthly_last_bar": "2025-01-31",
+        "weekly_last_bar": "2025-01-31"
+      },
+      {
+        "as_of": "2025-02-28",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.06615285806037251,
+        "monthly_ma24_distance": -0.1562165377751339,
+        "range_52w": 0.28296703296703296,
+        "monthly_last_bar": "2025-02-28",
+        "weekly_last_bar": "2025-02-28"
+      },
+      {
+        "as_of": "2025-03-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.0514820592823713,
+        "monthly_ma24_distance": -0.196130592503023,
+        "range_52w": 0.20054945054945056,
+        "monthly_last_bar": "2025-03-31",
+        "weekly_last_bar": "2025-03-28"
+      },
+      {
+        "as_of": "2025-04-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.17726051924798567,
+        "monthly_ma24_distance": 0.004637539663168155,
+        "range_52w": 0.521978021978022,
+        "monthly_last_bar": "2025-04-30",
+        "weekly_last_bar": "2025-04-25"
+      },
+      {
+        "as_of": "2025-05-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.23853211009174313,
+        "monthly_ma24_distance": 0.028444772811230035,
+        "range_52w": 0.49056603773584906,
+        "monthly_last_bar": "2025-05-31",
+        "weekly_last_bar": "2025-05-30"
+      },
+      {
+        "as_of": "2025-06-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "OVERHEATED",
+        "range_36m": 0.7703016241299304,
+        "monthly_ma24_distance": 0.6753317578622069,
+        "range_52w": 0.9011627906976745,
+        "monthly_last_bar": "2025-06-30",
+        "weekly_last_bar": "2025-06-27"
+      },
+      {
+        "as_of": "2025-07-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "OVERHEATED",
+        "range_36m": 0.6490649064906491,
+        "monthly_ma24_distance": 0.554714259960339,
+        "range_52w": 0.6655665566556656,
+        "monthly_last_bar": "2025-07-31",
+        "weekly_last_bar": "2025-07-25"
+      },
+      {
+        "as_of": "2025-08-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.5390539053905391,
+        "monthly_ma24_distance": 0.40189930120050166,
+        "range_52w": 0.5390539053905391,
+        "monthly_last_bar": "2025-08-31",
+        "weekly_last_bar": "2025-08-29"
+      },
+      {
+        "as_of": "2025-09-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.4752475247524752,
+        "monthly_ma24_distance": 0.30234752860681846,
+        "range_52w": 0.46314631463146316,
+        "monthly_last_bar": "2025-09-30",
+        "weekly_last_bar": "2025-09-26"
+      },
+      {
+        "as_of": "2025-10-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.42794279427942794,
+        "monthly_ma24_distance": 0.22593045605451678,
+        "range_52w": 0.42794279427942794,
+        "monthly_last_bar": "2025-10-31",
+        "weekly_last_bar": "2025-10-31"
+      },
+      {
+        "as_of": "2025-11-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.41144114411441146,
+        "monthly_ma24_distance": 0.19632221129936966,
+        "range_52w": 0.41144114411441146,
+        "monthly_last_bar": "2025-11-30",
+        "weekly_last_bar": "2025-11-28"
+      },
+      {
+        "as_of": "2025-12-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.35973597359735976,
+        "monthly_ma24_distance": 0.12614428003915035,
+        "range_52w": 0.34845132743362833,
+        "monthly_last_bar": "2025-12-31",
+        "weekly_last_bar": "2025-12-26"
+      },
+      {
+        "as_of": "2026-01-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.42684268426842686,
+        "monthly_ma24_distance": 0.19774397538882238,
+        "range_52w": 0.42367256637168144,
+        "monthly_last_bar": "2026-01-31",
+        "weekly_last_bar": "2026-01-30"
+      },
+      {
+        "as_of": "2026-02-28",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.41474147414741475,
+        "monthly_ma24_distance": 0.17043468455770427,
+        "range_52w": 0.41150442477876104,
+        "monthly_last_bar": "2026-02-28",
+        "weekly_last_bar": "2026-02-27"
+      },
+      {
+        "as_of": "2026-03-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.37513751375137516,
+        "monthly_ma24_distance": 0.10884467480354454,
+        "range_52w": 0.37831858407079644,
+        "monthly_last_bar": "2026-03-31",
+        "weekly_last_bar": "2026-03-27"
+      },
+      {
+        "as_of": "2026-04-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.45874587458745875,
+        "monthly_ma24_distance": 0.18746924717073976,
+        "range_52w": 0.3431241655540721,
+        "monthly_last_bar": "2026-04-30",
+        "weekly_last_bar": "2026-04-17"
+      },
+      {
+        "as_of": "2026-05-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.4004400440044004,
+        "monthly_ma24_distance": 0.09988704211715338,
+        "range_52w": 0.252400548696845,
+        "monthly_last_bar": "2026-05-31",
+        "weekly_last_bar": "2026-05-29"
+      },
+      {
+        "as_of": "2026-06-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "NORMAL",
+        "range_36m": 0.28602860286028603,
+        "monthly_ma24_distance": -0.03897216274089932,
+        "range_52w": 0.07396870554765292,
+        "monthly_last_bar": "2026-06-30",
+        "weekly_last_bar": "2026-06-26"
+      },
+      {
+        "as_of": "2026-07-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.18921892189218922,
+        "monthly_ma24_distance": -0.15207965312349447,
+        "range_52w": 0.21164772727272727,
+        "monthly_last_bar": "2026-07-31",
+        "weekly_last_bar": "2026-07-31"
+      },
+      {
+        "as_of": "2026-08-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.1188118811881188,
+        "monthly_ma24_distance": -0.23199999999999998,
+        "range_52w": 0.12845528455284552,
+        "monthly_last_bar": "2026-08-31",
+        "weekly_last_bar": "2026-08-28"
+      },
+      {
+        "as_of": "2026-09-30",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.1641304347826087,
+        "monthly_ma24_distance": -0.18832462706661635,
+        "range_52w": 0.21879815100154082,
+        "monthly_last_bar": "2026-09-30",
+        "weekly_last_bar": "2026-09-25"
+      },
+      {
+        "as_of": "2026-10-31",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.1358288770053476,
+        "monthly_ma24_distance": -0.2357679623722766,
+        "range_52w": 0.19126506024096385,
+        "monthly_last_bar": "2026-10-31",
+        "weekly_last_bar": "2026-10-30"
+      },
+      {
+        "as_of": "2026-11-27",
+        "evaluation_status": "READY",
+        "pattern_b_state": "DEPRESSED",
+        "range_36m": 0.1358288770053476,
+        "monthly_ma24_distance": -0.2357679623722766,
+        "range_52w": 0.8493150684931506,
+        "monthly_last_bar": "2026-10-31",
+        "weekly_last_bar": "2026-11-27"
+      }
+    ],
+    "provenance": {
+      "market_data_authority": "MarketDataRepositoryV2",
+      "identity_authority": "merged_pit_intervals.json",
+      "source_artifact": "data/market/rolling_authority/merged_pit_intervals.json",
+      "feature_contract_version": "V01",
+      "state_rule_version": "PATTERN_B_STATE_RULE_V02",
+      "operational_contract": "PATTERN_B_OPERATIONAL_V02",
+      "history_effective_from": "2010-01-04",
+      "history_segment_count": 1,
+      "market_transfer_stitched": false,
+      "history_stop_reason": ""
+    }
+  },
+  "market_strength": {
+    "applicability": "APPLICABLE",
+    "data_status": "READY",
+    "benchmark_name": "코스닥",
+    "benchmark_last_observation_date": "2026-11-27",
+    "stock_return_2w": 0.46036585365853666,
+    "stock_return_1m": 0.6127946127946129,
+    "stock_return_3m": 0.615514333895447,
+    "stock_return_6m": 0.07158836689038028,
+    "stock_return_12m": 0.10114942528735638,
+    "market_rs_2w": 0.44114807426159985,
+    "market_rs_1m": 0.7134307764500012,
+    "market_rs_3m": 0.884117317970815,
+    "market_rs_6m": 0.7721812605908529,
+    "market_rs_12m": 0.4019584926785116,
+    "percentile_2w": 99.43043124491456,
+    "percentile_1m": 99.179991799918,
+    "percentile_3m": 98.11951525282073,
+    "percentile_6m": 93.37526205450733,
+    "percentile_12m": 87.7956081081081,
+    "explanation": "최근으로 갈수록 시장 대비 상대강도가 개선되는 흐름입니다."
+  },
+  "flow": {
+    "data_status": "READY",
+    "state": "FLOW_RECENT_RECOVERY",
+    "net_buy_value_1d_krw": 23106735.0,
+    "net_buy_value_5d_krw": 17748563.0,
+    "net_buy_value_10d_krw": 31982233.0,
+    "net_buy_value_20d_krw": 23066838.0,
+    "net_buy_value_60d_krw": -3652216.0,
+    "intensity_1d": 0.1088,
+    "intensity_5d": 0.0071,
+    "intensity_10d": 0.0121,
+    "intensity_20d": 0.008,
+    "intensity_60d": -0.0009,
+    "positive_days_1d": 1,
+    "positive_days_5d": 3,
+    "positive_days_10d": 6,
+    "positive_days_20d": 12,
+    "positive_days_60d": 26,
+    "explanation": "최근 5일과 20일 외국인 수급은 순매수로 개선되었으나 60일 누적으로는 아직 순매도 상태로, 단기 수급 반등 및 회복 국면입니다 (5일 순매수 강도: +0.71%)."
+  },
+  "fundamentals": {
+    "status": "PARTIAL",
+    "applicability": "APPLICABLE",
+    "reason": "DISPLAY_WINDOW_PARTIAL",
+    "requested_as_of": "2026-11-29",
+    "company_family": "NON_FINANCIAL",
+    "currency": "KRW",
+    "filter_status": "FILTERED_ANNUAL_REVENUE",
+    "filter_passed": false,
+    "filter_reasons": [
+      "FILTERED_ANNUAL_REVENUE",
+      "FILTERED_OPERATING_LOSS",
+      "FILTERED_NET_LOSS"
+    ],
+    "summary": {
+      "latest_fy": "2025",
+      "latest_quarter": "2026Q3",
+      "latest_fy_revenue_krw": 35668112160,
+      "latest_4q_avg_revenue_krw": 35058470474.75,
+      "ttm_revenue_krw": 140233881899,
+      "ttm_operating_income_krw": -520759083,
+      "ttm_net_income_krw": -10842419461,
+      "ttm_operating_cash_flow_krw": 3447425595,
+      "ttm_operating_margin_pct": -0.37135040116415224,
+      "ttm_net_margin_pct": -7.731668919219527,
+      "ttm_operating_cash_flow_margin_pct": 2.4583399876806684,
+      "ttm_roe_pct": -24.90357265900712,
+      "latest_debt_ratio_pct": 673.3957261451706,
+      "filter_status": "FILTERED_ANNUAL_REVENUE",
+      "filter_passed": false,
+      "filter_reasons": [
+        "FILTERED_ANNUAL_REVENUE",
+        "FILTERED_OPERATING_LOSS",
+        "FILTERED_NET_LOSS"
+      ]
+    },
+    "quarterly": [
+      {
+        "quarter": "2023Q4",
+        "status": "DERIVATION_UNAVAILABLE",
+        "reason": "MISSING_PRIOR_CUMULATIVE",
+        "revenue_krw": null,
+        "revenue_yoy_pct": null,
+        "operating_income_krw": null,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": null,
+        "net_income_krw": null,
+        "net_margin_pct": null,
+        "operating_cash_flow_krw": null,
+        "operating_income_yoy_status": "UNAVAILABLE"
+      },
+      {
+        "quarter": "2024Q1",
+        "status": "PERIOD_AMBIGUOUS",
+        "reason": "MULTIPLE_CURRENT_INSTANT_CONTEXTS",
+        "revenue_krw": 4338609055,
+        "revenue_yoy_pct": -32.78324609883104,
+        "operating_income_krw": -1185461867,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -27.323546601504063,
+        "net_income_krw": 956480199,
+        "net_margin_pct": 22.045779808109494,
+        "operating_cash_flow_krw": 525286587,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "quarter": "2024Q2",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 4163016420,
+        "revenue_yoy_pct": -24.855671757833548,
+        "operating_income_krw": -691349539,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -16.606937596465208,
+        "net_income_krw": 1712511249,
+        "net_margin_pct": 41.136307816917046,
+        "operating_cash_flow_krw": 234635269,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "quarter": "2024Q3",
+        "status": "PERIOD_AMBIGUOUS",
+        "reason": "MULTIPLE_CURRENT_INSTANT_CONTEXTS",
+        "revenue_krw": 5285337966,
+        "revenue_yoy_pct": -11.128842031245735,
+        "operating_income_krw": -696796359,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -13.183572431553378,
+        "net_income_krw": -1269940558,
+        "net_margin_pct": -24.027613109500063,
+        "operating_cash_flow_krw": -1827206585,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "quarter": "2024Q4",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 3717021608,
+        "revenue_yoy_pct": null,
+        "operating_income_krw": -476627687,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -12.822838747403914,
+        "net_income_krw": 3981803680,
+        "net_margin_pct": 107.12350101570891,
+        "operating_cash_flow_krw": 770799412,
+        "operating_income_yoy_status": "UNAVAILABLE"
+      },
+      {
+        "quarter": "2025Q1",
+        "status": "PERIOD_AMBIGUOUS",
+        "reason": "MULTIPLE_CURRENT_INSTANT_CONTEXTS",
+        "revenue_krw": 4317671839,
+        "revenue_yoy_pct": -0.4825789955854872,
+        "operating_income_krw": -1046571342,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -24.23925163896644,
+        "net_income_krw": -1503123554,
+        "net_margin_pct": -34.81328850476355,
+        "operating_cash_flow_krw": -8553825055,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "quarter": "2025Q2",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 9942629744,
+        "revenue_yoy_pct": 138.83234512920802,
+        "operating_income_krw": -789158352,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -7.937118974748378,
+        "net_income_krw": -1454517567,
+        "net_margin_pct": -14.629103209618624,
+        "operating_cash_flow_krw": -2688463907,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "quarter": "2025Q3",
+        "status": "PERIOD_AMBIGUOUS",
+        "reason": "MULTIPLE_CURRENT_INSTANT_CONTEXTS",
+        "revenue_krw": 9905295551,
+        "revenue_yoy_pct": 87.41082622756919,
+        "operating_income_krw": -1971509933,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -19.903595231956142,
+        "net_income_krw": -1992454117,
+        "net_margin_pct": -20.11503954365955,
+        "operating_cash_flow_krw": 1800423987,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "quarter": "2025Q4",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 9719371777,
+        "revenue_yoy_pct": 161.4827892332231,
+        "operating_income_krw": -4199247095,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -43.20492302740319,
+        "net_income_krw": -3791851642,
+        "net_margin_pct": -39.01334087222662,
+        "operating_cash_flow_krw": -3460369890,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "quarter": "2026Q1",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 39523892245,
+        "revenue_yoy_pct": 815.3982451374532,
+        "operating_income_krw": 1545160010,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": 3.909432806925719,
+        "net_income_krw": -2892718074,
+        "net_margin_pct": -7.318909929388205,
+        "operating_cash_flow_krw": 1689294198,
+        "operating_income_yoy_status": "TURNED_TO_PROFIT"
+      },
+      {
+        "quarter": "2026Q2",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 42378316181,
+        "revenue_yoy_pct": 326.2284453122043,
+        "operating_income_krw": -600054600,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -1.4159472439564031,
+        "net_income_krw": -6278311047,
+        "net_margin_pct": -14.814913882337857,
+        "operating_cash_flow_krw": 738495877,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "quarter": "2026Q3",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 48612301696,
+        "revenue_yoy_pct": 390.7708351124595,
+        "operating_income_krw": 2733382602,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": 5.622820781236353,
+        "net_income_krw": 2120461302,
+        "net_margin_pct": 4.361984987381248,
+        "operating_cash_flow_krw": 4480005410,
+        "operating_income_yoy_status": "TURNED_TO_PROFIT"
+      }
+    ],
+    "annual": [
+      {
+        "fiscal_year": "2021",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 14873652754,
+        "revenue_yoy_pct": 9.357223299846014,
+        "operating_income_krw": 2852079375,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": 19.175379593509636,
+        "net_income_krw": -7418052691,
+        "net_margin_pct": -49.873778914228375,
+        "roe_pct": -24.521639799349128,
+        "debt_ratio_pct": 48.37540663841459,
+        "operating_income_yoy_status": "TURNED_TO_PROFIT"
+      },
+      {
+        "fiscal_year": "2022",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 10106936539,
+        "revenue_yoy_pct": -32.04805365459455,
+        "operating_income_krw": -6592229607,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -65.22480458408269,
+        "net_income_krw": -6385332078,
+        "net_margin_pct": -63.177720106984836,
+        "roe_pct": -22.79232920021899,
+        "debt_ratio_pct": 26.778508489569504,
+        "operating_income_yoy_status": "TURNED_TO_LOSS"
+      },
+      {
+        "fiscal_year": "2023",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 20963908578,
+        "revenue_yoy_pct": 107.4209974219766,
+        "operating_income_krw": -7194561087,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -34.31879632670281,
+        "net_income_krw": -3296462085,
+        "net_margin_pct": -15.724463177917986,
+        "roe_pct": -11.563375345940138,
+        "debt_ratio_pct": 38.93003723685061,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "fiscal_year": "2024",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 17503985049,
+        "revenue_yoy_pct": -16.504191077378206,
+        "operating_income_krw": -3050235452,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -17.425948682321685,
+        "net_income_krw": 5380854570,
+        "net_margin_pct": 30.740740208227084,
+        "roe_pct": 16.29512817033325,
+        "debt_ratio_pct": 28.368810295894537,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      },
+      {
+        "fiscal_year": "2025",
+        "status": "READY",
+        "reason": null,
+        "revenue_krw": 35668112160,
+        "revenue_yoy_pct": 103.77138154627087,
+        "operating_income_krw": -8331635222,
+        "operating_income_yoy_pct": null,
+        "operating_margin_pct": -23.3587782404237,
+        "net_income_krw": -8741946880,
+        "net_margin_pct": -24.509138136566854,
+        "roe_pct": -22.299580910623963,
+        "debt_ratio_pct": 476.5831117058946,
+        "operating_income_yoy_status": "LOSS_CONTINUED"
+      }
+    ]
+  },
+  "strategy": {
+    "action": "WAIT",
+    "state": "WAIT",
+    "position": "FLAT",
+    "reason": "ENTRY_CONDITIONS_NOT_MET",
+    "interpretation": "새 인증 세션의 진입 조건을 평가했습니다.",
+    "history": [],
+    "id": "PATTERN_A_FAST_FINAL_STRATEGY_V02_ALIGNMENT_MCAP_500B",
+    "strategy_id": "PATTERN_A_FAST_FINAL_STRATEGY_V02_ALIGNMENT_MCAP_500B",
+    "strategy_name": "A FAST Core V2 Alignment 500B",
+    "strategy_replay_mode": "CANONICAL_LEDGER_INCREMENTAL_V01",
+    "strategy_replay_scope": {
+      "type": "PUBLISHED_COMMON_REPORTS",
+      "report_count": 1250,
+      "requested_as_of": "2026-11-29",
+      "reference_market_date": "2026-11-27",
+      "output_strategy_id": "PATTERN_A_FAST_FINAL_STRATEGY_V02_ALIGNMENT_MCAP_500B",
+      "prior_canonical": {
+        "requested_as_of": "2026-11-22",
+        "reference_market_date": "2026-11-20",
+        "strategy_replay_mode": "CANONICAL_LEDGER_INCREMENTAL_V01",
+        "strategy_replay_digest": "57682d5489569063286b2ba705da2a8823dcda092eb5b29a9fd43d01e98d0af5",
+        "report_files_sha256": "9ec87556950d653a253f80b30ed7bef356584e998e19542f245c3c322e6dd1d1",
+        "report_count": 1248
+      },
+      "new_sessions": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ],
+      "event_count": 2,
+      "events_sha256": "506ee10ad90bf2f26edf72eae7542ab84005f27fd93167e4f5228d4b84954a0b"
+    },
+    "strategy_replay_digest": "2ca09600be21cf39eedfdc64f4b496b111ea23d630ef98257ad7988f95dd521d",
+    "research_group_id": "ALIGNMENT_MCAP_500B",
+    "promotion_gate_audit": []
+  },
+  "technical_details": {
+    "requested_as_of": "2026-11-29",
+    "reference_market_date": "2026-11-27",
+    "report_version": "0.7",
+    "report_status": "READY",
+    "asset_type": "COMMON",
+    "investability_status": "FILTERED_MARKET_CAP",
+    "investability_reason": "MARKET_CAP_BELOW_1000EOK (815.4억)",
+    "pattern_stage": "TRANSITION",
+    "pattern_score": 51.58,
+    "candidate_state": "candidate",
+    "flow_state": "FLOW_RECENT_RECOVERY",
+    "market_strength_applicability": "APPLICABLE",
+    "market_strength_status": "READY",
+    "relative_strength_status": "READY",
+    "trading_value_state": "TRADING_VALUE_EXPANDING",
+    "price_as_of": "2026-11-27",
+    "price_status": "AVAILABLE",
+    "price_source": "data/market/adjusted/stocks/043710.parquet",
+    "sector_name": null,
+    "data_quality": {
+      "cache_present": true,
+      "cache_first_date": "2010-01-04",
+      "cache_last_date": "2026-11-27",
+      "daily_rows_count": 3843,
+      "completed_month_count": 202,
+      "quality_status": "OK",
+      "quality_flags": []
+    },
+    "source_report": "artifacts/reporting/stock_reports/20261129/json/043710_코스리거글로벌.json"
+  },
+  "external_links": {
+    "naver_finance": "https://finance.naver.com/item/main.naver?code=043710",
+    "naver_chart": "https://stock.naver.com/fchart/domestic/stock/043710"
+  }
+}
